@@ -201,9 +201,9 @@ smi_hardware_config()
     {{0x17f3, 0x12}, hardware_type::npu8_vf},
 
     // npu9
-    {{0x17f1, 0x13}, hardware_type::npu9},
-    {{0x17f2, 0x13}, hardware_type::npu9_pf},
-    {{0x17f3, 0x13}, hardware_type::npu9_vf},
+    {{0x17f1, 0x16}, hardware_type::npu9},
+    {{0x17f2, 0x16}, hardware_type::npu9_pf},
+    {{0x17f3, 0x16}, hardware_type::npu9_vf},
 
     // npu10
     {{0x17f1, 0x14}, hardware_type::npu10},
@@ -216,9 +216,9 @@ smi_hardware_config()
     {{0x17f3, 0x15}, hardware_type::npu11_vf},
 
     // npu12
-    {{0x17f1, 0x16}, hardware_type::npu12},
-    {{0x17f2, 0x16}, hardware_type::npu12_pf},
-    {{0x17f3, 0x16}, hardware_type::npu12_vf},
+    {{0x17f1, 0x13}, hardware_type::npu12},
+    {{0x17f2, 0x13}, hardware_type::npu12_pf},
+    {{0x17f3, 0x13}, hardware_type::npu12_vf},
 
     {{0xb052, 0x01}, hardware_type::aie2ps},
   };
